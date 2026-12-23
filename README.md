@@ -52,7 +52,7 @@ Deterministic policy validation
 Final recommendation + safety review + agent trace
 ```
 
-This design follows the core multi-agent pattern of using specialized agents instead of a single overloaded agent, with a coordinator responsible for routing, orchestration, and final aggregation. [Google ADK guidance]
+This design follows the core multi-agent pattern of using specialized agents instead of a single overloaded agent, with a coordinator responsible for routing, orchestration, and final aggregation.
 
 ## Tools
 
