@@ -203,5 +203,5 @@ It is intended as a practical example of how agent-based systems can be applied 
 ## Capstone Links
 
 - **GitHub Repository:** [https://github.com/haadihaa/port-energy-dt-ops-assistant](https://github.com/haadihaa/port-energy-dt-ops-assistant)
-- **Demo Video:** add your YouTube link here
-- **Kaggle Capstone Writeup:** add your Kaggle submission link here
+- **Demo Video:** [YouTube](https://youtu.be/ncwSXwuINqk)
+- **Kaggle Capstone Writeup:** [Port Energy Multi-Agent Operations Assistant](https://www.kaggle.com/competitions/vibecoding-agents-capstone-project/writeups/port-energy-multi-agent-operations-assistant)
