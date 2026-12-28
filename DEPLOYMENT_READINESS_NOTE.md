@@ -1,7 +1,10 @@
-# Deployment Readiness Note
+# Readiness Note
 
 ## System
-Port Energy Digital Twin Ops Assistant
+Port Energy Digital Twin Ops Assistant (independent prototype)
+
+## Status
+This is a research and demonstration prototype. It uses synthetic scenarios, has not been deployed, and has not been piloted with port operators. It has not been validated against real port data.
 
 ## Scope of recent frontend fixes
 The scenario presentation layer was updated to improve consistency between predefined scenarios and custom scenarios.
@@ -13,30 +16,28 @@ The scenario presentation layer was updated to improve consistency between prede
 - Kept custom scenario ordering consistent with the same Battery Capacity -> Battery Level sequence.
 
 ## Why this matters
-These fixes improve dashboard usability and consistency in operator-facing decision-support views.
-They also support clearer user acceptance testing and reduce ambiguity during scenario review.
+These fixes improve dashboard usability and consistency in the decision-support views. They also support clearer user acceptance testing and reduce ambiguity during scenario review.
 
-## Validation completed
+## Checks completed
 - Manual visual check of predefined scenario display.
 - Manual visual check of custom scenario display.
 - Confirmed consistent battery-field ordering across predefined and custom scenarios.
 - Added frontend smoke test coverage for battery labels and ordering.
 - Added UAT checklist for operator-facing verification.
 
-## Remaining checks before pilot-facing use
-- Run full test suite inside the project virtual environment.
+## Remaining checks before any external demonstration
+- Run the full test suite inside the project virtual environment.
 - Capture final screenshots for UAT evidence.
 - Confirm evaluation output sections render correctly for at least one predefined and one custom scenario.
 - Confirm backend error handling is visible and understandable to end users.
-- Confirm wording of status, safety, and supervisory alerts is acceptable for operator workflows.
+- Confirm wording of status, safety, and supervisory alerts is clear.
 
-## Known residual risks
+## Known limitations
 - UI smoke tests validate rendered HTML content, but not full browser interaction behavior.
-- Final acceptance still depends on user feedback from port operators or project partners.
-- Deployment readiness also depends on backend/service stability, interface readiness, and scenario-logic validation beyond this UI fix.
+- No feedback from port operators or other external users has been collected.
+- Use in real operations would require backend and service stability, interface readiness, and scenario-logic validation against real data, none of which this prototype provides.
 
-## Recommended next action
+## Suggested next steps
 1. Run `python -m pytest -q` inside `.venv`.
 2. Execute the UAT checklist and save screenshots.
-3. Record test outcome in WP3 validation evidence.
-4. Carry the package forward as part of the WP3-to-WP4 readiness handover.
+3. Record the test outcome in the repository.
