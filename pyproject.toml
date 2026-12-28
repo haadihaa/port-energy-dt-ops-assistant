@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "port-energy-dt-ops-assistant"
 version = "0.1.0"
-description = "A solo capstone project for Port Energy Digital Twin Ops Assistant"
+description = "An independent prototype for Port Energy Digital Twin Ops Assistant"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [

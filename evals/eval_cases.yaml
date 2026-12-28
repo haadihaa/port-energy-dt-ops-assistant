@@ -1,5 +1,5 @@
 metadata:
-  suite_name: naviclean_capstone_eval_suite
+  suite_name: port_energy_eval_suite
   description: Scenario-based behavioral evaluation for the hybrid multi-agent port energy resilience assistant.
   minimum_pass_rate: 0.8
 

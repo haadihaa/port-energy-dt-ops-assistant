@@ -1,7 +1,7 @@
-# Naviclean Capstone Specification
+# Port Energy Multi-Agent Operations Assistant Specification
 
 ## Project title
-Naviclean: Hybrid Multi-Agent Port Energy Resilience Assistant
+Port Energy Multi-Agent Operations Assistant: Hybrid Multi-Agent Port Energy Resilience Assistant
 
 ## Problem statement
 Ports operating under disruption scenarios need fast, explainable energy-routing decisions that preserve critical loads, minimize unmet demand, and respect hard operating constraints. The current project already contains deterministic routing and safety logic, but it should be upgraded into a capstone-ready agentic system that demonstrates advanced reasoning, external tool use, independent review, and guardrails.
@@ -224,7 +224,7 @@ port-energy-dt-ops-assistant/
 ### Phase 1: formalize the project
 - Add `specs/capstone_spec.md`.
 - Add `specs/scenarios.feature`.
-- Document the current deterministic routing rules in README language suitable for Kaggle.
+- Document the current deterministic routing rules in README language suitable for a public project page.
 
 ### Phase 2: convert logic into tools
 - Wrap existing routing and evaluator code as reusable tool functions.
@@ -258,12 +258,12 @@ The project succeeds if it demonstrates all of the following:
 4. Human approval or escalation path for risky outcomes.
 5. Scenario-based evaluation in addition to unit tests.
 6. Clear alignment with the existing energy-routing logic.
-7. Kaggle-friendly documentation and demo narrative.
+7. Clear documentation and a demo narrative.
 
 ## Suggested README positioning
 Use language like this in the README:
 
-> Naviclean is a hybrid multi-agent port energy resilience assistant. An LLM Planner Agent proposes dispatch plans for disruption scenarios, deterministic tools simulate and validate those plans, and an independent Reviewer Agent checks safety before approval. The system combines advanced reasoning with hard operational guardrails.
+> The Port Energy Multi-Agent Operations Assistant is a hybrid multi-agent port energy resilience assistant. An LLM Planner Agent proposes dispatch plans for disruption scenarios, deterministic tools simulate and validate those plans, and an independent Reviewer Agent checks safety before approval. The system combines advanced reasoning with hard operational guardrails.
 
 ## Out of scope
 - Real hardware control
